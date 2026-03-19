@@ -1,0 +1,70 @@
+{
+  "sample_rate": 44100,
+  "format": "wav",
+  "files": [
+    {
+      "filename": "gunshot_pistol.wav",
+      "purpose": "gunshot pistol"
+    },
+    {
+      "filename": "gunshot_smg.wav",
+      "purpose": "gunshot smg"
+    },
+    {
+      "filename": "gunshot_shotgun.wav",
+      "purpose": "gunshot shotgun"
+    },
+    {
+      "filename": "gunshot_rifle.wav",
+      "purpose": "gunshot rifle"
+    },
+    {
+      "filename": "gunshot_sniper.wav",
+      "purpose": "gunshot sniper"
+    },
+    {
+      "filename": "reload.wav",
+      "purpose": "reload"
+    },
+    {
+      "filename": "player_hit.wav",
+      "purpose": "player hit"
+    },
+    {
+      "filename": "enemy_hit.wav",
+      "purpose": "enemy hit"
+    },
+    {
+      "filename": "enemy_death.wav",
+      "purpose": "enemy death"
+    },
+    {
+      "filename": "boss_death.wav",
+      "purpose": "boss death"
+    },
+    {
+      "filename": "contract_complete.wav",
+      "purpose": "contract complete"
+    },
+    {
+      "filename": "level_up.wav",
+      "purpose": "level up"
+    },
+    {
+      "filename": "xp_gain.wav",
+      "purpose": "xp gain"
+    },
+    {
+      "filename": "ui_click.wav",
+      "purpose": "ui click"
+    },
+    {
+      "filename": "ui_hover.wav",
+      "purpose": "ui hover"
+    },
+    {
+      "filename": "blood_contract_start_ambience.wav",
+      "purpose": "blood contract start ambience"
+    }
+  ]
+}
